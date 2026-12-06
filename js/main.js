@@ -7,3 +7,10 @@ window.addEventListener('scroll', function() {
         header.style.boxShadow = "none";
     }
 });
+
+document.querySelectorAll('[data-profile]').forEach(function (trigger) {
+    const profile = document.getElementById(trigger.dataset.profile);
+    trigger.addEventListener('click', function () {
+        profile.showModal();
+    });
+});

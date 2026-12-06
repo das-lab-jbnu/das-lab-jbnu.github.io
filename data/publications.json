@@ -1,0 +1,759 @@
+[
+  {
+    "id": "encrypted-kernel-trick",
+    "year": 2025,
+    "title": "Speed-up of Data Analysis with Kernel Trick in Encrypted Domain",
+    "authors": [
+      {
+        "name": "J.S. Yoo",
+        "aliases": [
+          "Joon Soo Yoo",
+          "Joonsoo Yoo"
+        ]
+      },
+      {
+        "name": "B.K. Song"
+      },
+      {
+        "name": "T.M. Ahn"
+      },
+      {
+        "name": "J.W. Heo"
+      },
+      {
+        "name": "J.W. Yoon",
+        "corresponding": true
+      }
+    ],
+    "type": "conference",
+    "researchOrigin": "prior-pi",
+    "venue": "Proceedings of the 40th ACM/SIGAPP Symposium on Applied Computing (ACMSAC)",
+    "description": [
+      "An efficient method leveraging kernel tricks to accelerate encrypted data analysis."
+    ],
+    "scope": "international",
+    "abbreviation": "ACMSAC",
+    "date": "2025-05-14",
+    "links": {
+      "doi": "https://doi.org/10.1145/3672608.3707713"
+    }
+  },
+  {
+    "id": "torus-location-pir",
+    "year": 2024,
+    "title": "Fast Private Location-based Information Retrieval over the Torus",
+    "authors": [
+      {
+        "name": "J.S. Yoo",
+        "aliases": [
+          "Joon Soo Yoo",
+          "Joonsoo Yoo"
+        ]
+      },
+      {
+        "name": "M.Y. Hong"
+      },
+      {
+        "name": "J.W. Heo"
+      },
+      {
+        "name": "K.H. Lee"
+      },
+      {
+        "name": "J.W. Yoon"
+      }
+    ],
+    "type": "conference",
+    "researchOrigin": "prior-pi",
+    "venue": "Proceedings of the IEEE International Conference on Advanced Video and Signal Based Surveillance (AVSS)",
+    "description": [
+      "An efficient torus-FHE approach enabling privacy-preserving location-based searches."
+    ],
+    "scope": "international",
+    "abbreviation": "AVSS",
+    "date": "2024-09-18",
+    "links": {
+      "doi": "https://doi.org/10.1109/AVSS61716.2024.10672601"
+    }
+  },
+  {
+    "id": "lda-tfhe",
+    "year": 2023,
+    "title": "Secure Dimensionality Reduction: Applying Linear Discriminant Analysis over the TFHE Homomorphic Encryption Scheme",
+    "authors": [
+      {
+        "name": "G.W. Jeon"
+      },
+      {
+        "name": "M.Y. Hong"
+      },
+      {
+        "name": "J.S. Yoo",
+        "aliases": [
+          "Joon Soo Yoo",
+          "Joonsoo Yoo"
+        ]
+      },
+      {
+        "name": "J.W. Yoon"
+      },
+      {
+        "name": "B.K. Song"
+      }
+    ],
+    "type": "conference",
+    "researchOrigin": "prior-pi",
+    "venue": "Proceedings of the 14th International Conference on Information and Communication Technology Convergence (ICTC)",
+    "description": [
+      "A method for performing linear discriminant analysis securely using the TFHE scheme."
+    ],
+    "scope": "international",
+    "abbreviation": "ICTC",
+    "links": {
+      "doi": "https://doi.org/10.1109/ICTC58733.2023.10392349"
+    },
+    "date": "2023-10-11"
+  },
+  {
+    "id": "encrypted-matrix-inverse",
+    "year": 2024,
+    "title": "Cheap and Fast Iterative Matrix Inverse in Encrypted Domain",
+    "authors": [
+      {
+        "name": "T.M. Ahn"
+      },
+      {
+        "name": "K.H. Lee"
+      },
+      {
+        "name": "J.S. Yoo",
+        "aliases": [
+          "Joon Soo Yoo",
+          "Joonsoo Yoo"
+        ]
+      },
+      {
+        "name": "J.W. Yoon"
+      }
+    ],
+    "type": "conference",
+    "researchOrigin": "prior-pi",
+    "venue": "Proceedings of the European Symposium on Research in Computer Security (ESORICS)",
+    "description": [
+      "An iterative approach for computing matrix inverses efficiently over encrypted data."
+    ],
+    "scope": "international",
+    "abbreviation": "ESORICS",
+    "date": "2024-01-12",
+    "conferenceYear": 2023,
+    "links": {
+      "doi": "https://doi.org/10.1007/978-3-031-50594-2_17"
+    }
+  },
+  {
+    "id": "pca-tfhe",
+    "year": 2024,
+    "title": "Principal Component Analysis over the Boolean Circuit Within TFHE Scheme",
+    "authors": [
+      {
+        "name": "H.J. Doh"
+      },
+      {
+        "name": "J.S. Yoo",
+        "aliases": [
+          "Joon Soo Yoo",
+          "Joonsoo Yoo"
+        ]
+      },
+      {
+        "name": "M.Y. Hong"
+      },
+      {
+        "name": "K.H. Lee"
+      },
+      {
+        "name": "T.M. Ahn"
+      },
+      {
+        "name": "J.W. Yoon"
+      }
+    ],
+    "type": "conference",
+    "researchOrigin": "prior-pi",
+    "venue": "Proceedings of the International Conference on Information Security Applications (WISA)",
+    "description": [
+      "We implement PCA using boolean circuits under the TFHE homomorphic encryption framework."
+    ],
+    "scope": "international",
+    "abbreviation": "WISA",
+    "date": "2024-01-11",
+    "conferenceYear": 2023,
+    "links": {
+      "doi": "https://doi.org/10.1007/978-981-99-8024-6_3"
+    }
+  },
+  {
+    "id": "bitwise-logistic-regression",
+    "year": 2019,
+    "title": "A Bitwise Logistic Regression Using Binary Approximation and Real Number Division in Homomorphic Encryption Scheme",
+    "authors": [
+      {
+        "name": "J.S. Yoo",
+        "aliases": [
+          "Joon Soo Yoo",
+          "Joonsoo Yoo"
+        ]
+      },
+      {
+        "name": "J.H. Hwang"
+      },
+      {
+        "name": "B.K. Song"
+      },
+      {
+        "name": "J.W. Yoon"
+      }
+    ],
+    "type": "conference",
+    "researchOrigin": "prior-pi",
+    "venue": "Proceedings of the 15th International Conference on Information Security Practice and Experience (ISPEC)",
+    "description": [
+      "Logistic regression executed via bitwise operations to support encrypted data analysis."
+    ],
+    "scope": "international",
+    "abbreviation": "ISPEC",
+    "date": "2019-11-06",
+    "links": {
+      "doi": "https://doi.org/10.1007/978-3-030-34339-2_2"
+    }
+  },
+  {
+    "id": "encrypted-logarithm",
+    "year": 2019,
+    "title": "Logarithm Design on Encrypted Data with Bitwise Operation",
+    "authors": [
+      {
+        "name": "J.S. Yoo",
+        "aliases": [
+          "Joon Soo Yoo",
+          "Joonsoo Yoo"
+        ]
+      },
+      {
+        "name": "B.K. Song"
+      },
+      {
+        "name": "J.W. Yoon"
+      }
+    ],
+    "type": "conference",
+    "researchOrigin": "prior-pi",
+    "venue": "Proceedings of the 19th International Conference on Information Security Applications (WISA)",
+    "description": [
+      "A bitwise approach to compute logarithms directly over encrypted data."
+    ],
+    "scope": "international",
+    "abbreviation": "WISA",
+    "date": "2019-04-12",
+    "conferenceYear": 2018,
+    "links": {
+      "doi": "https://doi.org/10.1007/978-3-030-17982-3_9"
+    }
+  },
+  {
+    "id": "lidar-radar-security",
+    "year": 2026,
+    "title": "Research Directions for LiDAR and Radar Security Based on Intervention Points in the Autonomous Driving Perception Pipeline",
+    "authors": [
+      {
+        "name": "M.S. Park",
+        "dasMember": true,
+        "aliases": [
+          "Minseok Park"
+        ]
+      },
+      {
+        "name": "J.S. Yoo",
+        "corresponding": true,
+        "aliases": [
+          "Joon Soo Yoo",
+          "Joonsoo Yoo"
+        ],
+        "dasMember": true
+      }
+    ],
+    "type": "journal",
+    "researchOrigin": "das-lab",
+    "venue": "Journal of the Korea Institute of Information Security & Cryptology",
+    "description": [
+      "자율주행 인지 파이프라인의 개입 위치에 따른 LiDAR/Radar 보안 기술과 향후 연구 방향",
+      "Received: April 8, 2026; Modified: May 18, 2026; Accepted: June 10, 2026.",
+      "Supported by the Korea Institute for Advancement of Technology (KIAT) grant funded by the Ministry of Education (P0031061)."
+    ],
+    "scope": "domestic",
+    "abbreviation": "JKIISC",
+    "date": "2026-08",
+    "links": {
+      "doi": "https://doi.org/10.13089/JKIISC.2026.36.4.1135",
+      "paper": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003368953"
+    },
+    "indexing": [
+      "KCI"
+    ],
+    "citation": "36(4), 1135–1153",
+    "bibtex": "@article{park2026lidarradar,\n  author = {Park, Minseok and Yoo, Joonsoo},\n  title = {Research Directions for {LiDAR} and Radar Security Based on Intervention Points in the Autonomous Driving Perception Pipeline},\n  journal = {Journal of the Korea Institute of Information Security & Cryptology},\n  year = {2026},\n  volume = {36},\n  number = {4},\n  pages = {1135--1153},\n  doi = {10.13089/JKIISC.2026.36.4.1135}\n}"
+  },
+  {
+    "id": "velopir",
+    "year": 2025,
+    "title": "Versatile and Fast Location-Based Private Information Retrieval with Fully Homomorphic Encryption over the Torus",
+    "authors": [
+      {
+        "name": "J.S. Yoo",
+        "aliases": [
+          "Joon Soo Yoo",
+          "Joonsoo Yoo"
+        ]
+      },
+      {
+        "name": "T.H. Kim"
+      },
+      {
+        "name": "J.W. Yoon"
+      }
+    ],
+    "type": "preprint",
+    "researchOrigin": "prior-pi",
+    "venue": "arXiv",
+    "description": [
+      "This manuscript introduces a flexible PIR scheme leveraging torus-based FHE to enable efficient location-based queries."
+    ],
+    "abbreviation": "arXiv",
+    "date": "2025-06-15",
+    "status": "public-preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2506.12761"
+    }
+  },
+  {
+    "id": "bidirectional-biometric-authentication",
+    "year": 2025,
+    "title": "Bidirectional Biometric Authentication Using Transciphering and (T)FHE",
+    "authors": [
+      {
+        "name": "J.S. Yoo",
+        "aliases": [
+          "Joon Soo Yoo",
+          "Joonsoo Yoo"
+        ]
+      },
+      {
+        "name": "T.M. Ahn"
+      },
+      {
+        "name": "J.W. Yoon"
+      }
+    ],
+    "type": "preprint",
+    "researchOrigin": "prior-pi",
+    "venue": "arXiv",
+    "description": [
+      "This paper presents a lightweight biometric authentication protocol using TFHE-based transciphering to minimize ciphertext size and network overhead."
+    ],
+    "abbreviation": "arXiv",
+    "date": "2025-06-15",
+    "status": "public-preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2506.12802"
+    }
+  },
+  {
+    "id": "secure-permutation",
+    "year": 2024,
+    "title": "Accelerating Secure Permutation: Application to Matrix Algebra",
+    "authors": [
+      {
+        "name": "J.W. Heo"
+      },
+      {
+        "name": "J.S. Yoo",
+        "aliases": [
+          "Joon Soo Yoo",
+          "Joonsoo Yoo"
+        ]
+      },
+      {
+        "name": "B.K. Song"
+      },
+      {
+        "name": "J.W. Yoon"
+      }
+    ],
+    "type": "journal",
+    "researchOrigin": "prior-pi",
+    "venue": "IEEE Access",
+    "description": [
+      "We present techniques to accelerate secure permutation operations with applications to encrypted matrix computations."
+    ],
+    "scope": "international",
+    "abbreviation": "IEEE Access",
+    "links": {
+      "doi": "https://doi.org/10.1109/ACCESS.2024.3522400"
+    }
+  },
+  {
+    "id": "t-bmpnet",
+    "year": 2021,
+    "title": "t-BMPNet: Trainable Bitwise Multilayer Perceptron Neural Network over Fully Homomorphic Encryption Scheme",
+    "authors": [
+      {
+        "name": "J.S. Yoo",
+        "aliases": [
+          "Joon Soo Yoo",
+          "Joonsoo Yoo"
+        ]
+      },
+      {
+        "name": "J.W. Yoon",
+        "corresponding": true
+      }
+    ],
+    "type": "journal",
+    "researchOrigin": "prior-pi",
+    "venue": "Security and Communication Networks",
+    "description": [
+      "This paper introduces t-BMPNet, a neural network designed for efficient evaluation in the encrypted domain."
+    ],
+    "scope": "international",
+    "date": "2021-12-04",
+    "links": {
+      "doi": "https://doi.org/10.1155/2021/7621260"
+    }
+  },
+  {
+    "id": "lwe-fhe-review",
+    "year": 2020,
+    "title": "Analysis and Trends in Learning with Errors (LWE) and Fully Homomorphic Encryption",
+    "authors": [
+      {
+        "name": "J.S. Yoo",
+        "aliases": [
+          "Joon Soo Yoo",
+          "Joonsoo Yoo"
+        ]
+      },
+      {
+        "name": "J.W. Yoon"
+      }
+    ],
+    "type": "journal",
+    "researchOrigin": "prior-pi",
+    "venue": "Review of KIISC",
+    "description": [
+      "LWE와 완전동형암호에 대한 분석 및 동향",
+      "An overview of lattice-based encryption and fully homomorphic encryption developments."
+    ],
+    "scope": "domestic",
+    "abbreviation": "Review of KIISC",
+    "date": "2020-10",
+    "links": {
+      "paper": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE10484347"
+    }
+  },
+  {
+    "id": "bitwise-data-mining",
+    "year": 2019,
+    "title": "A Bitwise Design and Implementation for Privacy-Preserving Data Mining: From Atomic Operations to Advanced Algorithms",
+    "authors": [
+      {
+        "name": "B.K. Song"
+      },
+      {
+        "name": "J.S. Yoo",
+        "aliases": [
+          "Joon Soo Yoo",
+          "Joonsoo Yoo"
+        ]
+      },
+      {
+        "name": "M.Y. Hong"
+      },
+      {
+        "name": "J.W. Yoon"
+      }
+    ],
+    "type": "journal",
+    "researchOrigin": "prior-pi",
+    "venue": "Security and Communication Networks",
+    "description": [
+      "Comprehensive bitwise constructions enable efficient privacy-preserving data mining using FHE."
+    ],
+    "scope": "international",
+    "links": {
+      "doi": "https://doi.org/10.1155/2019/3648671"
+    },
+    "date": "2019-10-16"
+  },
+  {
+    "id": "2026-sar-ship-tracking",
+    "year": 2026,
+    "title": "Ship Tracking and Maritime Boundary Intrusion Early-Warning System Using SAR Satellite Imagery",
+    "authors": [
+      {
+        "name": "M.S. Park",
+        "dasMember": true
+      },
+      {
+        "name": "Ino Ryu",
+        "dasMember": true,
+        "aliases": [
+          "Ryu Inno"
+        ]
+      },
+      {
+        "name": "Mahmoud Buhedma",
+        "dasMember": true
+      },
+      {
+        "name": "J.S. Yoo",
+        "dasMember": true,
+        "aliases": [
+          "Joon Soo Yoo",
+          "Joonsoo Yoo"
+        ],
+        "corresponding": true
+      }
+    ],
+    "type": "conference",
+    "researchOrigin": "das-lab",
+    "venue": "CISC-W",
+    "abbreviation": "CISC-W",
+    "links": {
+      "pdf": "assets/publications/2026/conferences/ship-tracking-and-maritime-boundary-intrusion-early-warning-system-using-sar-satellite-imagery_minseok-park_cisc-w-2026.pdf"
+    }
+  },
+  {
+    "id": "2026-persistent-state-amplification",
+    "year": 2026,
+    "title": "Persistent-State Amplification Attack on Multi-Object Trackers via a Single Forward Pass",
+    "authors": [
+      {
+        "name": "Wang-Jin Kim",
+        "dasMember": true,
+        "aliases": [
+          "Kim Wang Jin"
+        ]
+      },
+      {
+        "name": "J.S. Yoo",
+        "dasMember": true,
+        "aliases": [
+          "Joon Soo Yoo",
+          "Joon-Soo Yoo"
+        ],
+        "corresponding": true
+      }
+    ],
+    "type": "conference",
+    "researchOrigin": "das-lab",
+    "venue": "CISC-W",
+    "abbreviation": "CISC-W"
+  },
+  {
+    "id": "2026-uav-prompt-injection-evaluation",
+    "year": 2026,
+    "title": "Repeated Evaluation of Prompt Injection in a Simulated UAV Mission Environment",
+    "authors": [
+      {
+        "name": "Seung Ah Baek",
+        "dasMember": true,
+        "aliases": [
+          "Seung-ah Baek"
+        ]
+      },
+      {
+        "name": "Jin Seong Kim",
+        "dasMember": true,
+        "aliases": [
+          "Jinsung Kim"
+        ]
+      },
+      {
+        "name": "J.S. Yoo",
+        "dasMember": true,
+        "aliases": [
+          "Joon Soo Yoo"
+        ],
+        "corresponding": true
+      }
+    ],
+    "type": "conference",
+    "researchOrigin": "das-lab",
+    "venue": "CISC-W",
+    "abbreviation": "CISC-W"
+  },
+  {
+    "id": "2026-ros2-callback-anomaly-detection",
+    "year": 2026,
+    "title": "Real-Time Anomaly Detection Using ROS 2 Callback Temporal Features",
+    "authors": [
+      {
+        "name": "Ye Jin Lee",
+        "dasMember": true,
+        "aliases": [
+          "Yejin Lee"
+        ]
+      },
+      {
+        "name": "J.S. Yoo",
+        "dasMember": true,
+        "aliases": [
+          "Joon Soo Yoo"
+        ],
+        "corresponding": true
+      }
+    ],
+    "type": "conference",
+    "researchOrigin": "das-lab",
+    "venue": "CISC-W",
+    "abbreviation": "CISC-W",
+    "links": {
+      "pdf": "assets/publications/2026/conferences/real-time-anomaly-detection-using-ros-2-callback-temporal-features_ye-jin-lee_cisc-w-2026.pdf"
+    }
+  },
+  {
+    "id": "2026-autonomous-perception-delay-defense",
+    "year": 2026,
+    "title": "Defense Techniques Against Delay-Inducing Attacks in Autonomous Object Detection and Tracking Pipelines",
+    "authors": [
+      {
+        "name": "Jin-Seong Kim",
+        "dasMember": true,
+        "aliases": [
+          "Jinsung Kim"
+        ]
+      },
+      {
+        "name": "J.S. Yoo",
+        "dasMember": true,
+        "aliases": [
+          "Joon Soo Yoo",
+          "Joon-soo Yoo"
+        ],
+        "corresponding": true
+      }
+    ],
+    "type": "conference",
+    "researchOrigin": "das-lab",
+    "venue": "CISC-S",
+    "abbreviation": "CISC-S"
+  },
+  {
+    "id": "2026-cascaded-fusion-detector-analysis",
+    "year": 2026,
+    "title": "Vulnerability Analysis of Cascaded Fusion Detectors under Environment-Dependent Camera Patch–LiDAR Spoofing Combined Attacks",
+    "authors": [
+      {
+        "name": "Yong Jun Choi",
+        "dasMember": true,
+        "aliases": [
+          "Yongjun Choi"
+        ]
+      },
+      {
+        "name": "J.S. Yoo",
+        "dasMember": true,
+        "aliases": [
+          "Joon Soo Yoo"
+        ],
+        "corresponding": true
+      }
+    ],
+    "type": "conference",
+    "researchOrigin": "das-lab",
+    "venue": "IICC",
+    "abbreviation": "IICC"
+  },
+  {
+    "id": "2026-wireguard-specification-repair",
+    "year": 2026,
+    "title": "Trace-Driven LLM-Based Repair of Formally Verified WireGuard Protocol Specifications",
+    "authors": [
+      {
+        "name": "Ho Young Lee"
+      },
+      {
+        "name": "J.S. Yoo",
+        "dasMember": true,
+        "aliases": [
+          "Joon Soo Yoo"
+        ],
+        "corresponding": true
+      },
+      {
+        "name": "Ji Won Yoon",
+        "corresponding": true
+      }
+    ],
+    "type": "conference",
+    "scope": "international",
+    "venue": "2nd Workshop on the Uses of Large Language Models for Cybersecurity at ESORICS 2026",
+    "abbreviation": "LLM4Sec"
+  },
+  {
+    "id": "arxiv-2611.26023",
+    "year": 2026,
+    "date": "2026-11-19",
+    "title": "Detecting Formation-Preserving GNSS Spoofing of UAV Swarms through Transmitter Parallax in Pseudorange and Doppler",
+    "authors": [
+      {
+        "name": "M.S. Park",
+        "dasMember": true
+      },
+      {
+        "name": "J.S. Yoo",
+        "aliases": [
+          "Joon Soo Yoo"
+        ],
+        "dasMember": true,
+        "corresponding": true
+      }
+    ],
+    "type": "preprint",
+    "researchOrigin": "das-lab",
+    "venue": "arXiv",
+    "abbreviation": "arXiv",
+    "status": "public-preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2611.26023"
+    }
+  },
+  {
+    "id": "arxiv-2608.06885",
+    "year": 2026,
+    "date": "2026-08-07",
+    "title": "Rigid-Covert GNSS Spoofing of UAV Swarms: A Structural Blind Spot, Its Detection Limit, and Absolute-Anchor Defenses",
+    "authors": [
+      {
+        "name": "M.S. Park",
+        "dasMember": true
+      },
+      {
+        "name": "J.S. Yoo",
+        "aliases": [
+          "Joon Soo Yoo"
+        ],
+        "dasMember": true,
+        "corresponding": true
+      }
+    ],
+    "type": "preprint",
+    "researchOrigin": "das-lab",
+    "venue": "arXiv",
+    "abbreviation": "arXiv",
+    "status": "public-preprint",
+    "links": {
+      "paper": "https://arxiv.org/abs/2608.06885"
+    }
+  }
+]

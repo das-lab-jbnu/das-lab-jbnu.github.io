@@ -142,20 +142,20 @@
 
     <section class="news container">
         <h2 class="section-title">Latest News</h2>
-        <ul class="news-list">
-            <li><span class="date">2026.07.01</span> - Ryu Ino and Kim Wang Jin began their undergraduate internships at DAS Lab</li>
-            <li><span class="date">2026.07.01</span> - Minseok Park began an undergraduate research internship at ETRI (July 1–August 31, 2026)</li>
-            <li><span class="date">2026.06.10</span> - Minseok Park and Prof. Joon Soo Yoo's paper on LiDAR and radar security was accepted by the Journal of the Korea Institute of Information Security &amp; Cryptology (KCI)</li>
-            <li><span class="date">2026.05.07</span> - DAS Lab attended CISC 2026, where Jinsung Kim presented his research</li>
-            <li><span class="date">2026.04.24</span> - Yongjun Choi selected for a six-month training program in Oxford, beginning September 2026</li>
-            <li><span class="date">2026.04.23</span> - DAS Lab attended IICC 2026, where Yongjun Choi presented his research</li>
-            <li><span class="date">2026.04.01</span> - Welcomes a new student (Seung-ah) to DAS Lab</li>
-            <li><span class="date">2026.02.26</span> - Selected for the "Advanced Industry Talent Cultivation Boot Camp" project</li>
-            <li><span class="date">2026.02.21</span> - DAS Lab Official Website Launches</li>
-            <li><span class="date">2026.02.04</span> - Welcomes a new PhD student (Mahmoud) to DAS Lab</li>
-            <li><span class="date">2026.01.14</span> - Welcomes a new undergraduate student (Minseok) to DAS Lab</li>
-            <li><span class="date">2026.01.14</span> - Welcomes two new graduate students (Yongjun, Jinsung) to DAS Lab</li>
-        </ul>
+        <div class="news-tabs" role="tablist" aria-label="News categories" hidden>
+            <button type="button" role="tab" id="news-research-tab" aria-controls="news-research" aria-selected="true" data-category="research">Research &amp; Achievements</button>
+            <button type="button" role="tab" id="news-event-tab" aria-controls="news-event" aria-selected="false" tabindex="-1" data-category="event">Events &amp; Activities</button>
+        </div>
+        <p class="news-status" role="status"></p>
+        <noscript><p>Enable JavaScript to view the latest news.</p></noscript>
+        <div id="news-research" role="tabpanel" aria-labelledby="news-research-tab" tabindex="0" hidden>
+            <ul class="news-list"></ul>
+            <nav class="news-pagination" aria-label="Research &amp; Achievements pages"></nav>
+        </div>
+        <div id="news-event" role="tabpanel" aria-labelledby="news-event-tab" tabindex="0" hidden>
+            <ul class="news-list"></ul>
+            <nav class="news-pagination" aria-label="Events &amp; Activities pages"></nav>
+        </div>
     </section>
 
     <section class="join-us container">
@@ -180,5 +180,6 @@
             <p>&copy; 2026 DAS Lab @ JBNU. All Rights Reserved.</p>
         </div>
     </footer>
+    <script src="js/news.js" defer></script>
 </body>
 </html>
