@@ -74,6 +74,32 @@
     ]
   },
   {
+    "id": "20261028-cisc-w",
+    "date": "2026-10-28",
+    "title": "CISC-W 2026 in Yeosu",
+    "description": "DAS Lab attended CISC-W 2026 in Yeosu, where undergraduate researchers presented their work.",
+    "images": [
+      {
+        "src": "assets/images/gallery/2026/20261028_cisc_w/group-photo--2e27f502e70884c43e37.webp",
+        "thumbnail": "assets/images/gallery/2026/20261028_cisc_w/group-photo--2e27f502e70884c43e37_thumb.webp",
+        "alt": "DAS Lab group photo at CISC-W 2026",
+        "sourceHash": "7a9d0dc105f98d6b8c78d5408d757551d13ed25c69165370f96c2d38532204eb"
+      },
+      {
+        "src": "assets/images/gallery/2026/20261028_cisc_w/sar-research-presentatio--2169d0a83c444bf28534.webp",
+        "thumbnail": "assets/images/gallery/2026/20261028_cisc_w/sar-research-presentatio--2169d0a83c444bf28534_thumb.webp",
+        "alt": "Oral presentation on maritime boundary monitoring at CISC-W 2026",
+        "sourceHash": "9bca07ba90b78e91b19ee99a04e990aee9459657827ce4dd97e45df1cc8d4672"
+      },
+      {
+        "src": "assets/images/gallery/2026/20261028_cisc_w/ros2-research-presentati--cbc809df66c8643c2576.webp",
+        "thumbnail": "assets/images/gallery/2026/20261028_cisc_w/ros2-research-presentati--cbc809df66c8643c2576_thumb.webp",
+        "alt": "Oral presentation on ROS 2 anomaly detection at CISC-W 2026",
+        "sourceHash": "dc605d58c361f44213cf4b78b968a9e15d9274472927d80e9c061e535e7ce29c"
+      }
+    ]
+  },
+  {
     "id": "202609-oxford-cybersecurity-training",
     "date": "2026-09",
     "title": "Cybersecurity Training at the University of Oxford",
