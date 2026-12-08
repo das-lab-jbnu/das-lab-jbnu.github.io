@@ -638,6 +638,12 @@ nav {
     margin-top: 12px;
 }
 
+.student-researcher-id {
+    margin: 2px 0 0;
+    font-size: 0.875rem;
+    color: #595959;
+}
+
 .student-profile-content ul {
     padding-left: 1.25em;
 }
@@ -660,6 +666,18 @@ nav {
     object-fit: cover; /* 사진이 일그러지지 않게 꽉 채움 */
     border: 3px solid #f0f0f0;
     margin-bottom: 15px;
+}
+
+.student-item img.student-photo-yejin,
+.student-profile-content img.student-photo-yejin {
+    box-sizing: border-box;
+    object-fit: contain;
+    background: #fafafa;
+    padding: 8px 0;
+}
+
+.student-profile-content img.student-photo-yejin {
+    padding: 16px;
 }
 
 .student-photo-placeholder {
