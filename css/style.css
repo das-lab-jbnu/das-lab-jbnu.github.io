@@ -567,6 +567,17 @@ nav {
     transition: transform 0.3s ease; /* 마우스 올렸을 때 효과 */
 }
 
+.honorary-alumnus {
+    border: 2px solid #e8d59b;
+    border-radius: 10px;
+}
+
+.honorary-alumnus .affiliation {
+    font-size: 0.9rem;
+    color: #003366;
+    text-wrap: balance;
+}
+
 .student-item:hover {
     transform: translateY(-5px); /* 살짝 위로 올라가는 효과 */
 }
