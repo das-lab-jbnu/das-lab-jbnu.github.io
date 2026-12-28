@@ -569,6 +569,7 @@ nav {
 
 .student-item.honorary-alumnus img {
     border-color: #e8d59b;
+    box-shadow: 0 0 9px rgb(218 165 32 / 26%);
 }
 
 .honorary-alumnus .affiliation {
