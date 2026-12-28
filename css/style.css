@@ -567,9 +567,8 @@ nav {
     transition: transform 0.3s ease; /* 마우스 올렸을 때 효과 */
 }
 
-.honorary-alumnus {
-    border: 2px solid #e8d59b;
-    border-radius: 10px;
+.student-item.honorary-alumnus img {
+    border-color: #e8d59b;
 }
 
 .honorary-alumnus .affiliation {
